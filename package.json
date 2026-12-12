@@ -1069,7 +1069,7 @@
 		"json-format-highlight": "^1.0.4",
 		"lodash": "^4.17.20",
 		"lodash.defaults": "^4.1.0",
-		"mongodb": "^3.6.9",
+		"mongodb": "^7.10.0",
 		"mysql2": "^3.23.1",
 		"officegen": "^0.6.5",
 		"pg": "^8.5.1",
